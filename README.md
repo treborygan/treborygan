@@ -8,7 +8,7 @@
 
 </div>
 
-I work in warehouse operations, mostly with stock control, reporting and process improvement. I also build software, usually because I’m tired of doing the same thing manually.
+I work in warehouse & logistics administration, mostly with stock control, reporting and process improvement. I also build software, usually because I’m tired of doing the same thing manually.
 
 If a part is missing from a bin, I want to know when it last moved, where it went and where else we have it. If I have to open three reports to answer that, I’ll probably end up building a tool for it.
 
@@ -34,7 +34,7 @@ I also get into all kinds of random topics if I find them interesting enough.
 
 I start with the actual process. Sometimes changing a step in the workflow saves more time than automating it.
 
-I use ChatGPT and Codex to explore ideas, write code, debug and test. My favourite check for a dashboard is still to pick one number and see if I can get the same result from the original data.
+I use AI to explore ideas, write code, debug and test. My favourite check for a dashboard is still to pick one number and see if I can get the same result from the original data.
 
 <details>
 <summary><strong>Tools and technologies I use</strong></summary>
